@@ -1,13 +1,4 @@
-# ClaudeAIB2BSaaS
+# Moved
 
-## Getting Started
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/ivanchemodanov95/ClaudeAIB2BSaaS.git
-   ```
-2. Change into the project directory:
-   ```bash
-   cd ClaudeAIB2BSaaS
-   ```
-
+This site now lives at https://ivanchemodanov95.github.io/ — this page redirects there.
+The previous version is kept in the git history of this repository.
